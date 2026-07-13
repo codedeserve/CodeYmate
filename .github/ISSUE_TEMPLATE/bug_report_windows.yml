@@ -1,0 +1,82 @@
+name: Bug Report (Windows)
+description: File a Windows bug report to help us improve CodeYmate
+labels: ["bug", "os:windows"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug! You may write the report in any language.
+
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Which version of CodeYmate are you using?
+      placeholder: e.g. v1.0.0
+    validations:
+      required: true
+
+  - type: input
+    id: windows_version
+    attributes:
+      label: Windows Version
+      description: Which Windows version? (Settings → System → About)
+      placeholder: e.g. Windows 11 23H2 (Build 22631)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: arch
+    attributes:
+      label: Architecture
+      options:
+        - x64 (64-bit)
+        - ARM64
+        - x86 (32-bit)
+        - Not sure
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - Crash / unable to launch
+        - Broken feature
+        - Behavior not as expected
+        - UI / display issue
+        - Performance issue
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What went wrong? What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: How can we reproduce this bug?
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs & Screenshots
+      description: If you have error logs or screenshots, paste them here (drag & drop images).
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context
+      description: Anything else that might help? (plugins, network setup, project config, etc.)
+    validations:
+      required: false
