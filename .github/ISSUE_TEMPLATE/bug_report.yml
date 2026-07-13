@@ -1,90 +1,88 @@
-name: Bug 反馈
-description: 提交 Bug 报告，帮助我们改进 CodeYmate
+name: Bug Report
+description: File a bug report to help us improve CodeYmate
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        感谢你花时间反馈 Bug！请尽可能详细地填写以下信息，帮助我们快速定位和解决问题。
+        Thanks for taking the time to report a bug! You may write the report in any language.
 
   - type: input
     id: version
     attributes:
-      label: 版本号
-      description: 你使用的 CodeYmate 版本号是什么？
-      placeholder: 如 v1.0.0
+      label: Version
+      description: Which version of CodeYmate are you using?
+      placeholder: e.g. v1.0.0
     validations:
       required: true
 
   - type: dropdown
     id: os
     attributes:
-      label: 操作系统
-      description: 你使用的是什么操作系统？
+      label: Operating System
       options:
         - macOS
         - Windows 10
         - Windows 11
         - Linux (Ubuntu/Debian)
-        - Linux (其他发行版)
-        - 其他
+        - Linux (other)
+        - Other
     validations:
       required: true
 
   - type: dropdown
     id: severity
     attributes:
-      label: 严重程度
+      label: Severity
       options:
-        - 崩溃/闪退（无法使用）
-        - 功能异常（某功能完全不可用）
-        - 体验问题（可用但不符合预期）
-        - 界面/显示问题
-        - 性能问题
-        - 其他
+        - Crash / unable to launch
+        - Broken feature
+        - Behavior not as expected
+        - UI / display issue
+        - Performance issue
+        - Other
     validations:
       required: true
 
   - type: textarea
     id: description
     attributes:
-      label: Bug 描述
-      description: 请清晰描述发生了什么问题
+      label: Description
+      description: What went wrong? What did you expect to happen?
       placeholder: |
-        1. 我做了什么操作...
-        2. 期望的结果是...
-        3. 实际发生的是...
+        1. I tried to...
+        2. I expected...
+        3. What actually happened...
     validations:
       required: true
 
   - type: textarea
     id: steps
     attributes:
-      label: 复现步骤
-      description: 请详细列出复现此 Bug 的步骤
+      label: Steps to Reproduce
+      description: How can we reproduce this bug?
       placeholder: |
-        1. 打开 CodeYmate
-        2. 点击...
-        3. 输入...
-        4. 看到错误...
+        1. Open CodeYmate
+        2. Click on...
+        3. Type...
+        4. See the error...
     validations:
       required: true
 
   - type: textarea
     id: logs
     attributes:
-      label: 日志/截图
-      description: 如果有错误日志或截图，请粘贴在这里（拖拽或粘贴图片即可）
+      label: Logs & Screenshots
+      description: If you have error logs or screenshots, paste them here (drag & drop images).
       placeholder: |
-        日志内容：
         ```
-        粘贴日志...
+        Paste your logs here...
         ```
 
   - type: textarea
     id: context
     attributes:
-      label: 补充信息
-      description: 任何你认为可能有帮助的额外信息（插件、网络环境、特定项目配置等）
+      label: Additional Context
+      description: Anything else that might help? (plugins, network setup, project config, etc.)
     validations:
       required: false

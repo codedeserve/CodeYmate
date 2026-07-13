@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: 使用文档
+  - name: Documentation
     url: https://github.com/codedeserve/CodeYmate#readme
-    about: 请先查阅使用文档
-  - name: 讨论区
+    about: Check the docs before opening an issue
+  - name: Discussions
     url: https://github.com/codedeserve/CodeYmate/discussions
-    about: 一般性问题请在 Discussions 中讨论
+    about: General questions and community discussions
